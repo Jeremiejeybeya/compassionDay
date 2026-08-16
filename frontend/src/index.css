@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F5F1E6;
+  color: #211F1C;
+  font-family: 'Inter', sans-serif;
+}
+
+.dropcap::first-letter {
+  font-family: 'Fraunces', serif;
+  font-size: 3.2rem;
+  line-height: 0.8;
+  float: left;
+  padding-right: 0.5rem;
+  padding-top: 0.3rem;
+  color: #6E2A34;
+  font-weight: 600;
+}
+
+::selection {
+  background-color: #AD8A4E;
+  color: #F5F1E6;
+}
+
+:focus-visible {
+  outline: 2px solid #AD8A4E;
+  outline-offset: 2px;
+}
